@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Treino da Musa 💖</title>
+  <link rel="manifest" href="manifest.json" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff0f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      padding: 30px 20px;
+      background: linear-gradient(90deg, #ffb6c1, #98fb98);
+      color: #333;
+    }
+    header h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+    .tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: #ffe6f0;
+      padding: 15px;
+    }
+    .tab-btn {
+      background: #ff69b4;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .tab-btn:hover {
+      background: #e754a8;
+    }
+    .tab-content {
+      display: none;
+      padding: 20px;
+    }
+    .active {
+      display: block;
+    }
+    .exercise-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 15px;
+      margin: 20px auto;
+      max-width: 500px;
+      text-align: center;
+      position: relative;
+    }
+    .exercise-card label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .exercise-card img {
+      width: 250px;
+      height: 160px;
+      object-fit: contain;
+      border-radius: 15px;
+      margin-top: 10px;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Programa de Treino 💪 da Minha Musa</h1>
+  <p>Feito com carinho para você arrasar todos os dias 💕</p>
+</header>
+
+<div class="tabs">
+  <button class="tab-btn" onclick="showTab('A')">Treino A</button>
+  <button class="tab-btn" onclick="showTab('B')">Treino B</button>
+  <button class="tab-btn" onclick="showTab('C')">Treino C</button>
+  <button class="tab-btn" onclick="showTab('D')">Treino D</button>
+  <button class="tab-btn" onclick="showTab('E')">Treino E</button>
+</div>
+
+<!-- Treino A -->
+<div id="A" class="tab-content active">
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Agachamento Hack - 4x12</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Sled-Hack-Squat.gif" alt="Agachamento hack" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Extensora Drop - 4x10+10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/LEG-EXTENSION.gif" alt="Extensora drop" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Leg Press - 4x12</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2015/11/Leg-Press.gif" alt="Leg Press" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Afundo Step - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/05/Reverse-Lunge-Knee.gif" alt="Afundo step" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Adutora - 4x12</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/HIP-ADDUCTION-MACHINE.gif" alt="Adutora" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Panturrilha - 4x15</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Lever-Seated-Calf-Raise.gif" alt="Panturrilha" />
+  </div>
+</div>
+
+<!-- Treino B -->
+<div id="B" class="tab-content">
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Supino inclinado - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Incline-Barbell-Bench-Press.gif" alt="Supino inclinado" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Voador peito - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Pec-Deck-Fly.gif" alt="Voador peito" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Tríceps corda - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Rope-Pushdown.gif" alt="Tríceps corda" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Tríceps arremesso - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/High-Pulley-Overhead-Tricep-Extension.gif" alt="Tríceps arremesso" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Elevação lateral - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Dumbbell-Lateral-Raise.gif" alt="Elevação lateral" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Desenvolvimento - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/04/Lever-Shoulder-Press.gif" alt="Desenvolvimento" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Elevação frontal corda</label>
+    <img src="https://www.hipertrofia.org/blog/wp-content/uploads/2018/09/elevacao-frontal-no-cabo.gif" alt="Elevação frontal corda" />
+  </div>
+</div>
+
+<!-- Treino C -->
+<div id="C" class="tab-content">
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Abdominal supra - 4x15</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2015/11/Crunch.gif" alt="Abdominal supra" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Prancha isométrica - 4x30</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2025/07/body-saw-plank.gif" alt="Prancha isométrica" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Abdominal infra - 4x15</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Lying-Leg-Raise.gif" alt="Abdominal infra" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Prancha lateral - 4x25</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Side-Plank-1.png" alt="Prancha lateral" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Hiperextensão lombar - 4x15</label>
+    <img src="https://www.mundoboaforma.com.br/wp-content/uploads/2023/01/28441301-hiperextensao-de-solo.gif" alt="Hiperextensão lombar" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Lombar no banco - 4x15</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Weighted-Back-Extension.gif" alt="Lombar no banco" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Panturrilha - 4x15</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Standing-Calf-Raise.gif" alt="Panturrilha" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Dia de cardio (ebaaa)</label>
+    <img src="https://i.pinimg.com/originals/69/58/ff/6958ffea0d27645b8f205d495685a872.gif" alt="Dia de cardio (ebaaa)" />
+  </div>
+</div>
+
+<!-- Treino D -->
+<div id="D" class="tab-content">
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Agachamento sumô - 4x12</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/BODYWEIGHT-SUMO-SQUAT.gif" alt="Agachamento sumô" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Abdutora drop - 4x12</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/HiP-ABDUCTION-MACHINE.gif" alt="Abdutora drop" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Cadeira flexora + stiff - 4x12+10</label>
+    <img src="https://treinomestre.com.br/wp-content/uploads/2017/11/cadeira-flexora-e-a-mesa-flexora-diferencas.jpg" alt="Cadeira flexora" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Mesa flexora - 4x12</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Leg-Curl.gif" alt="Mesa flexora" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Búlgaro - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/05/Dumbbell-Bulgarian-Split-Squat.gif" alt="Búlgaro" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Elevação pélvica - 4x12</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Barbell-Hip-Thrust.gif" alt="Elevação pélvica" />
+  </div>
+</div>
+
+<!-- Treino E -->
+<div id="E" class="tab-content">
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Barra fixa graviton - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/04/Assisted-Pull-up.gif" alt="Barra fixa graviton" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Puxador frente fechado - 4x12</label>
+    <img src="https://www.inspireusafoundation.org/wp-content/uploads/2023/06/close-grip-lat-pulldown-standard-bar-attachment.gif" alt="Puxador frente fechado" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Puxador frente romana - 4x12</label>
+    <img src="https://www.inspireusafoundation.org/wp-content/uploads/2022/08/cable-seated-row.gif" alt="Puxador frente romana" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Voador costas - 4x10</label>
+    <img src="https://www.mundoboaforma.com.br/wp-content/uploads/2020/12/ombros-voador-invertido-na-maquina.gif" alt="Voador costas" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Rosca scott - 4x10</label>
+    <img src="https://www.hipertrofia.org/blog/wp-content/uploads/2024/10/lever-hammer-grip-preacher-curl.gif" alt="Rosca scott" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Rosca barra inversa - 4x10</label>
+    <img src="https://www.hipertrofia.org/blog/wp-content/uploads/2024/03/barbell-reverse-curl.gif" alt="Rosca barra inversa" />
+  </div>
+  <div class="exercise-card">
+    <label><input type="checkbox" /> Giro de punho halter - 4x10</label>
+    <img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Dumbbell-Wrist-Curl.gif" alt="Giro de punho halter" />
+  </div>
+</div>
+
+<div class="footer">
+  Criado com 💖 por você.
+</div>
+
+<script>
+  function showTab(tabId) {
+    document.querySelectorAll('.tab-content').forEach(tab => {
+      tab.classList.remove('active');
+    });
+    document.getElementById(tabId).classList.add('active');
+  }
+
+  // Salvar checkboxes no localStorage para persistência
+  function saveCheck() {
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+    const states = Array.from(checkboxes).map(chk => chk.checked);
+    localStorage.setItem('checklist', JSON.stringify(states));
+  }
+
+  // Restaurar estado dos checkboxes ao carregar a página
+  window.onload = () => {
+    const savedStates = JSON.parse(localStorage.getItem('checklist') || '[]');
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+    checkboxes.forEach((chk, i) => {
+      chk.checked = savedStates[i] || false;
+      chk.addEventListener('change', saveCheck);
+    });
+  };
+</script>
+
+<script>
+  // Para ativar a aba inicial "A" na primeira vez
+  showTab('A');
+</script>
+
+<script>
+  // Registro do Service Worker
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js')
+      .then(reg => console.log('Service Worker registrado:', reg.scope))
+      .catch(err => console.error('Erro no registro do SW:', err));
+    });
+  }
+</script>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+      .then(reg => console.log('Service Worker registrado!', reg))
+      .catch(err => console.error('Erro ao registrar o Service Worker', err));
+  }
+</script>
+
+</body>
+
+</html>
+
